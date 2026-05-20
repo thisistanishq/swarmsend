@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SwarmSentry — Pitch Deck</title>
+  <meta name="description" content="SwarmSentry: Real-Time Security & Behavioral Routing Fabric for Enterprise Multi-Agent AI Ecosystems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-hex">
+        <svg viewBox="0 0 100 100" class="hex-svg">
+          <polygon points="50,3 93,25 93,75 50,97 7,75 7,25" fill="none" stroke="url(#preloader-grad)" stroke-width="1.5" class="hex-path"/>
+          <defs>
+            <linearGradient id="preloader-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00f0ff"/>
+              <stop offset="100%" stop-color="#a855f7"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <span class="preloader-text">SWARMSENTRY</span>
+      <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="deck-nav">
+    <div class="nav-logo">
+      <svg viewBox="0 0 32 32" width="24" height="24" class="nav-icon">
+        <polygon points="16,1 30,9 30,23 16,31 2,23 2,9" fill="none" stroke="#00f0ff" stroke-width="1.5"/>
+        <circle cx="16" cy="16" r="4" fill="#00f0ff" opacity="0.6"/>
+      </svg>
+      <span>SwarmSentry</span>
+    </div>
+    <div class="nav-dots" id="navDots"></div>
+    <div class="nav-counter">
+      <span id="currentSlide">01</span>
+      <span class="nav-sep">/</span>
+      <span id="totalSlides">05</span>
+    </div>
+  </nav>
+
+  <!-- Slide Progress Bar -->
+  <div id="progress-track"><div id="progress-fill"></div></div>
+
+  <!-- Canvas for particle background -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Slides Container -->
+  <main id="slides-container">
+
+    <!-- SLIDE 1: Title & Vision -->
+    <section class="slide active" data-slide="1" id="slide-1">
+      <div class="slide-grid slide-1-grid">
+        <div class="slide-content">
+          <div class="slide-tag">
+            <span class="tag-dot"></span>
+            ENTERPRISE SECURITY INFRASTRUCTURE
+          </div>
+          <h1 class="title-main">
+            <span class="title-accent">Swarm</span>Sentry
+          </h1>
+          <p class="subtitle">
+            Real-Time Security & Behavioral Routing Fabric for Enterprise Multi-Agent AI Ecosystems.
+          </p>
+          <div class="divider-line"></div>
+          <p class="core-value">
+            Eliminating cascading agent drift and preventing unauthorized autonomous database writes in production infrastructure with <span class="metric">sub-150ms</span> execution latency.
+          </p>
+          <div class="cta-row">
+            <button class="btn-primary" onclick="goToSlide(2)">
+              <span>Explore Architecture</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <div class="version-badge">v2.4 LTS</div>
+          </div>
+        </div>
+        <div class="slide-visual slide-1-visual">
+          <div class="hex-cluster">
+            <div class="hex-node hex-1"><div class="hex-inner">Agent<br/>Alpha</div></div>
+            <div class="hex-node hex-2"><div class="hex-inner">Agent<br/>Beta</div></div>
+            <div class="hex-node hex-3"><div class="hex-inner">Agent<br/>Gamma</div></div>
+            <div class="hex-node hex-4 hex-center"><div class="hex-inner hex-sentry">Sentry<br/>Core</div></div>
+            <div class="hex-node hex-5"><div class="hex-inner">Agent<br/>Delta</div></div>
+            <div class="hex-node hex-6"><div class="hex-inner">Agent<br/>Echo</div></div>
+            <svg class="hex-lines" viewBox="0 0 400 400">
+              <line x1="200" y1="200" x2="120" y2="80" stroke="url(#line-grad)" stroke-width="1" opacity="0.4"/>
+              <line x1="200" y1="200" x2="300" y2="90" stroke="url(#line-grad)" stroke-width="1" opacity="0.4"/>
+              <line x1="200" y1="200" x2="330" y2="220" stroke="url(#line-grad)" stroke-width="1" opacity="0.4"/>
+              <line x1="200" y1="200" x2="280" y2="330" stroke="url(#line-grad)" stroke-width="1" opacity="0.4"/>
+              <line x1="200" y1="200" x2="80" y2="300" stroke="url(#line-grad)" stroke-width="1" opacity="0.4"/>
+              <defs>
+                <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.8"/>
+                  <stop offset="100%" stop-color="#a855f7" stop-opacity="0.2"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: The Core Problem -->
+    <section class="slide" data-slide="2" id="slide-2">
+      <div class="slide-grid slide-2-grid">
+        <div class="slide-content">
+          <div class="slide-tag">
+            <span class="tag-dot tag-dot-red"></span>
+            THREAT ANALYSIS
+          </div>
+          <h2 class="slide-heading">The Core Problem</h2>
+          <h3 class="slide-subheading">Cascading Agent Drift</h3>
+
+          <div class="problem-cards">
+            <div class="problem-card" data-delay="0">
+              <div class="card-icon card-icon-shift">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#00f0ff" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <h4>The Shift</h4>
+              <p>Enterprises are transitioning from single-turn LLM chatbots to autonomous multi-agent networks where AI agents call other AI agents and independently execute code.</p>
+            </div>
+
+            <div class="problem-card" data-delay="1">
+              <div class="card-icon card-icon-vuln">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#ff3366" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><circle cx="12" cy="15" r="0.5" fill="#ff3366"/></svg>
+              </div>
+              <h4>The Vulnerability</h4>
+              <p>Multi-agent collaboration causes micro-hallucinations to compound exponentially across internal loops. This results in processing spirals, race conditions, and unvetted production database overrides.</p>
+            </div>
+
+            <div class="problem-card" data-delay="2">
+              <div class="card-icon card-icon-blind">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#f59e0b" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M4 4l16 16"/><path d="M9 9a3 3 0 004.2 4.2"/></svg>
+              </div>
+              <h4>The Market Blindspot</h4>
+              <p>Existing AI firewalls only scan user-to-LLM inputs or final system outputs. They are structurally blind to the emergent, chaotic state trajectories inside internal agent-to-agent swarms.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: The Technical Solution -->
+    <section class="slide" data-slide="3" id="slide-3">
+      <div class="slide-grid slide-3-grid">
+        <div class="slide-content">
+          <div class="slide-tag">
+            <span class="tag-dot tag-dot-green"></span>
+            TECHNICAL ARCHITECTURE
+          </div>
+          <h2 class="slide-heading">The Solution</h2>
+          <h3 class="slide-subheading">Inline Circuit-Breaker Architecture</h3>
+          <p class="delivery-method">
+            Inline, non-blocking evaluation layer deployed as a <span class="code-inline">sidecar proxy</span> between interacting enterprise agents.
+          </p>
+
+          <div class="pillars">
+            <div class="pillar" data-delay="0">
+              <div class="pillar-number">01</div>
+              <div class="pillar-body">
+                <h4>Binary Vector State Compression</h4>
+                <p>Condenses high-dimensional agent conversation vectors into <span class="metric">96-byte</span> bit signatures to map interaction loops instantly without compute overhead.</p>
+                <div class="pillar-tag">DETECTION</div>
+              </div>
+            </div>
+
+            <div class="pillar" data-delay="1">
+              <div class="pillar-number">02</div>
+              <div class="pillar-body">
+                <h4>Predictive Preemption</h4>
+                <p>Applies Kaplan-Meier survival curves to live agent telemetry, calculating the mathematical safety half-life of an active loop to kill rogue sequences before state corruption occurs.</p>
+                <div class="pillar-tag pillar-tag-purple">PREDICTION</div>
+              </div>
+            </div>
+
+            <div class="pillar" data-delay="2">
+              <div class="pillar-number">03</div>
+              <div class="pillar-body">
+                <h4>Asynchronous Circuit-Breaker</h4>
+                <p>Quarantines drifting agent execution pipelines within <span class="metric">150ms</span> using a Redis-backed pub/sub system, routing the workflow cleanly back to human-in-the-loop oversight.</p>
+                <div class="pillar-tag pillar-tag-red">ENFORCEMENT</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: Market & Monetization -->
+    <section class="slide" data-slide="4" id="slide-4">
+      <div class="slide-grid slide-4-grid">
+        <div class="slide-content">
+          <div class="slide-tag">
+            <span class="tag-dot tag-dot-purple"></span>
+            MARKET DYNAMICS
+          </div>
+          <h2 class="slide-heading">Market & Monetization</h2>
+
+          <div class="market-layout">
+            <div class="market-section">
+              <h4 class="market-label">Target Customers</h4>
+              <div class="target-chips">
+                <div class="chip">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M8 21V7m8 0v14"/></svg>
+                  Enterprise AI Infrastructure Architects
+                </div>
+                <div class="chip chip-alt">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22,7 13.5,15.5 8.5,10.5 2,17"/><polyline points="16,7 22,7 22,13"/></svg>
+                  FinTech High-Frequency Trading Networks
+                </div>
+                <div class="chip chip-alt2">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  Fortune 500 CISOs / Algorithmic Compliance
+                </div>
+              </div>
+            </div>
+
+            <div class="market-columns">
+              <div class="market-section">
+                <h4 class="market-label">Business Model</h4>
+                <p class="market-desc">Developer-first, high-throughput usage tiering.</p>
+                <div class="model-visual">
+                  <div class="tier tier-free">
+                    <span class="tier-name">Developer</span>
+                    <span class="tier-detail">Free Tier</span>
+                  </div>
+                  <div class="tier-arrow">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#555" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  </div>
+                  <div class="tier tier-pro">
+                    <span class="tier-name">Growth</span>
+                    <span class="tier-detail">Usage-Based</span>
+                  </div>
+                  <div class="tier-arrow">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#555" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  </div>
+                  <div class="tier tier-enterprise">
+                    <span class="tier-name">Enterprise</span>
+                    <span class="tier-detail">Fixed Fee</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="market-section">
+                <h4 class="market-label">Pricing Structure</h4>
+                <p class="market-desc">Charged dynamically per million inter-agent vector state evaluations, paired with a fixed-fee Enterprise tier for air-gapped, on-premise cloud deployments.</p>
+                <div class="pricing-metric">
+                  <span class="pricing-value">$<span class="counter" data-target="X">X</span></span>
+                  <span class="pricing-unit">/ 1M evaluations</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: Defensibility -->
+    <section class="slide" data-slide="5" id="slide-5">
+      <div class="slide-grid slide-5-grid">
+        <div class="slide-content">
+          <div class="slide-tag">
+            <span class="tag-dot tag-dot-cyan"></span>
+            ENGINEERING ADVANTAGE
+          </div>
+          <h2 class="slide-heading">Defensibility & Moat</h2>
+
+          <div class="defense-layout">
+            <div class="tech-stack-section">
+              <h4 class="market-label">Tech Stack Foundation</h4>
+              <div class="stack-grid">
+                <div class="stack-item"><span class="stack-icon">C++</span><span class="stack-label">Core Engine</span></div>
+                <div class="stack-item"><span class="stack-icon">Py</span><span class="stack-label">FastAPI</span></div>
+                <div class="stack-item"><span class="stack-icon stack-icon-redis">R</span><span class="stack-label">Redis Pub/Sub</span></div>
+                <div class="stack-item"><span class="stack-icon stack-icon-torch">T</span><span class="stack-label">PyTorch Quant</span></div>
+                <div class="stack-item"><span class="stack-icon stack-icon-grpc">G</span><span class="stack-label">gRPC / WS</span></div>
+              </div>
+            </div>
+
+            <div class="moat-section">
+              <h4 class="market-label">The Unfair Moat</h4>
+              <div class="moat-comparison">
+                <div class="moat-col moat-them">
+                  <div class="moat-col-header">Linear Competitors</div>
+                  <p>Read strings sequentially after execution. Single-point prompt parsers scanning outputs one-at-a-time.</p>
+                  <div class="moat-verdict moat-weak">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M15 9l-6 6M9 9l6 6"/></svg>
+                    Structurally Blind
+                  </div>
+                </div>
+                <div class="moat-vs">VS</div>
+                <div class="moat-col moat-us">
+                  <div class="moat-col-header">SwarmSentry</div>
+                  <p>Analyzes the complete, unified relational interaction graph across all active agent nodes simultaneously. Captures distributed multi-agent anomalies that single-point parsers are mathematically blind to.</p>
+                  <div class="moat-verdict moat-strong">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5"/></svg>
+                    Full Graph Intelligence
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Keyboard hint -->
+  <div id="kb-hint">
+    <span>Use</span>
+    <kbd>&larr;</kbd><kbd>&rarr;</kbd>
+    <span>or scroll to navigate</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
